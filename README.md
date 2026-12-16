@@ -46,3 +46,7 @@ php spark serve
 - Koneksi database berhasil.
 - Landing page dan data jadwal berhasil ditampilkan.
 - Pengujian menyeluruh fitur customer dan admin belum dilakukan.
+
+## Dokumentasi
+<img width="2550" height="1473" alt="image" src="https://github.com/user-attachments/assets/62464bed-ac97-4c4f-b4f5-e7c05a250107" />
+
