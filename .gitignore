@@ -1,0 +1,8 @@
+site/vendor/
+site/node_modules/
+site/.env
+site/writable/logs/*
+site/writable/cache/*
+site/writable/session/*
+site/writable/uploads/*
+site/test_db.php
